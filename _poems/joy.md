@@ -1,8 +1,8 @@
 ---
 title: "Joy"
 date: 2026-11-28
-summary: ""
-tags: []
+summary: "Rejoice; Love covers old pain; you have your certainty"
+tags: [reflection, joy]
 ---
 
 Well, a funny thing what you name things
