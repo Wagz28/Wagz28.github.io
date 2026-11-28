@@ -36,7 +36,7 @@ Each rejoices in each own's lot.
 For exceedingly so,
 O exceedingly so
 That passion of Christ:
-Suffient, when not forgot.
+Sufficient, when not forgot.
 
 [Ezekiel 10](https://www.bible.com/bible/59/EZK.10)
 [Romans 10:17](https://www.bible.com/bible/59/ROM.10.17)
