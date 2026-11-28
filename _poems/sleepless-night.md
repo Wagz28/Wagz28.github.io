@@ -1,5 +1,6 @@
 ---
 title: "Sleepness Night & Phantom Goodbyes"
+vault_title: "Sleepless night & Phantom Goodbyes"
 date: 2025-10-05
 summary: "Keep the distance."
 tags: [consolation, love, trust]
