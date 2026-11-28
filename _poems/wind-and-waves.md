@@ -1,5 +1,6 @@
 ---
 title: "Wind and Waves"
+vault_title: "Winds & Waves"
 date: 2026-04-19
 summary: "Like a soft breeze upon my heart is His Love"
 tags: [glorify, love, submission]
