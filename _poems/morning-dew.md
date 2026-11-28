@@ -1,5 +1,6 @@
 ---
 title: "Morning Dew"
+vault_title: "Worship Him"
 date: 2026-02-28
 summary: "Worship & Adore for what else is so sure?"
 tags: [love, praise, fullness]
