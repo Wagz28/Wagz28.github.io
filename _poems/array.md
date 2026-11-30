@@ -1,8 +1,8 @@
 ---
 title: "Array"
 date: 2026-11-29
-summary: ""
-tags: []
+summary: "A dream, one that matters so focus"
+tags: [riddle-like, love, reflective, chaos, peace]
 ---
 
 Multicoloured array
