@@ -1,8 +1,8 @@
 ---
 title: "Alive"
 date: 2026-12-07
-summary: ""
-tags: []
+summary: "This God—who is like Him."
+tags: [contemplation, christmas, commentary]
 ---
 
 This God—who is like Him.
