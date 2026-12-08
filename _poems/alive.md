@@ -1,6 +1,6 @@
 ---
 title: "Alive"
-date: 2026-12-07
+date: 2026-12-06
 summary: "This God—who is like Him."
 tags: [contemplation, christmas, commentary]
 ---
@@ -135,6 +135,3 @@ And the joy that He is indeed wonderfully,
 O so wonderfully,
 
 Alive
-
-
-_Sun 6 Dec 2026_
