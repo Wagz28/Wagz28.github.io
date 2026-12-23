@@ -7,7 +7,7 @@ title: Poetry
   <h2>Poetry</h2>
   <p>A selection of original poems.</p>
 
-  {% assign sorted_poems = site.poems | sort: "date" | reverse % %}
+  {% assign sorted_poems = site.poems | sort: "date" | reverse %}
 
   {% assign all_tags = "" | split: "" %}
   {% for poem in sorted_poems %}
